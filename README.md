@@ -14,8 +14,8 @@
 
 ## 🛠️ Tech Stack
 
-**Programming Languages:** ![Python](assets/badges/python.svg) ![R](assets/badges/r.svg)<br>
-**Hydrological Models:** ![SWAT](assets/badges/swat.svg) ![MODFLOW](assets/badges/modflow.svg) ![FEFLOW](assets/badges/feflow.svg) ![HYDRUS](assets/badges/hydrus.svg) ![COMSOL](assets/badges/comsol.svg)
+**Programming Languages:** Python · R<br>
+**Hydrological Models:** SWAT · MODFLOW · FEFLOW · HYDRUS · COMSOL
 
 ## 📫 Get in Touch
 
