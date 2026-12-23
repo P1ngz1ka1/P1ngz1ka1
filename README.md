@@ -6,8 +6,9 @@
 
 ## 🙋 About Me
 
-- 🌐 Personal website: [p1ngz1ka1.github.io](https://p1ngz1ka1.github.io)
-- ✨ I'll keep sharing my projects and learning journey here.
+- Ph.D. student at Jilin University
+- Major: Hydrology and Water Resources
+- Research interests: Soil water and groundwater
 
 ## 🛠️ Tech Stack
 
@@ -16,6 +17,6 @@
 
 ## 📫 Get in Touch
 
-Feel free to connect with me!
+Feel free to connect with me on GitHub!
 
-[<img src="assets/googlescholar.svg" alt="Google Scholar" width="24" height="24">](https://scholar.google.com/citations?user=uG84tlwAAAAJ&hl=en)&nbsp;&nbsp;&nbsp;&nbsp;     [<img src="assets/researchgate.svg" alt="ResearchGate" width="24" height="24">](https://www.researchgate.net/profile/Zikai-Ping)
+[<img src="assets/googlescholar.svg" alt="Google Scholar" width="24" height="24">](https://scholar.google.com/citations?user=uG84tlwAAAAJ&hl=en)&nbsp;&nbsp;&nbsp;&nbsp;[<img src="assets/researchgate.svg" alt="ResearchGate" width="24" height="24">](https://www.researchgate.net/profile/Zikai-Ping)
