@@ -1,19 +1,21 @@
-<h1 align="center">Hi, I'm Zikai Ping 👋</h1>
+<p align="center">
+  <img src="assets/banner.svg" alt="Hello, I'm Zikai Ping — Hydrology and Water Resources, Jilin University" width="100%">
+</p>
 
-<p align="center">Welcome to my GitHub profile!</p>
+<p align="center"><em>Welcome to my GitHub profile! 🌊</em></p>
 
 ---
 
-## 🙋 About Me
+## 🌊 About Me
 
-- Ph.D. student at Jilin University
-- Major: Hydrology and Water Resources
-- Research interests: Soil water and groundwater
+- 🎓 Ph.D. student at Jilin University
+- 📚 Major: Hydrology and Water Resources
+- 🔬 Research interests: Soil water and groundwater
 
 ## 🛠️ Tech Stack
 
-**Programming Languages:** Python · R<br>
-**Hydrological Models:** SWAT · MODFLOW · FEFLOW · HYDRUS · COMSOL
+**Programming Languages:** ![Python](assets/badges/python.svg) ![R](assets/badges/r.svg)<br>
+**Hydrological Models:** ![SWAT](assets/badges/swat.svg) ![MODFLOW](assets/badges/modflow.svg) ![FEFLOW](assets/badges/feflow.svg) ![HYDRUS](assets/badges/hydrus.svg) ![COMSOL](assets/badges/comsol.svg)
 
 ## 📫 Get in Touch
 
