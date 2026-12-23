@@ -2,27 +2,24 @@
   <img src="assets/banner.svg" alt="Hello, I'm Zikai Ping — Hydrology and Water Resources, Jilin University" width="100%">
 </p>
 
-<h3 align="center"><em>Welcome to my GitHub profile! 🌊</em></h3>
+<p align="center"><em>Welcome to my GitHub profile! 🌊</em></p>
 
 ---
 
 ## 🌊 About Me
 
-<h3>
-🎓 Ph.D. student at Jilin University<br>
-📚 Major: Hydrology and Water Resources<br>
-🔬 Research interests: Cold-region groundwater heat–salt simulation · Hydrogeological parameter inversion
-</h3>
+- 🎓 Ph.D. student at Jilin University
+- 📚 Major: Hydrology and Water Resources
+- 🔬 Research interests:<br>
+  Cold-region groundwater heat–salt simulation · Hydrogeological parameter inversion
 
 ## 🛠️ Tech Stack
 
-<h3>
-Programming Languages: Python · R<br>
-Hydrological Models: SWAT · MODFLOW · FEFLOW · HYDRUS · COMSOL
-</h3>
+**Programming Languages:** Python · R<br>
+**Hydrological Models:** SWAT · MODFLOW · FEFLOW · HYDRUS · COMSOL
 
 ## 📫 Get in Touch
 
-<h3>Feel free to connect with me on GitHub!</h3>
+Feel free to connect with me on GitHub!
 
 [<img src="assets/googlescholar.svg" alt="Google Scholar" width="30" height="30">](https://scholar.google.com/citations?user=uG84tlwAAAAJ&hl=en)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[<img src="assets/researchgate.svg" alt="ResearchGate" width="30" height="30">](https://www.researchgate.net/profile/Zikai-Ping)
