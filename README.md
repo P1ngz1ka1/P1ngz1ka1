@@ -16,4 +16,4 @@
 
 ## 📫 Get in Touch
 
-Feel free to connect with me on GitHub!
+Feel free to connect with me on GitHub! [<img src="assets/googlescholar.svg" alt="Google Scholar" width="24" height="24">](https://scholar.google.com/citations?user=uG84tlwAAAAJ&hl=en) [<img src="assets/researchgate.svg" alt="ResearchGate" width="24" height="24">](https://www.researchgate.net/profile/Zikai-Ping)
