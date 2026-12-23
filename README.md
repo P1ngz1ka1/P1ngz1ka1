@@ -10,7 +10,7 @@
 
 - 🎓 Ph.D. student at Jilin University
 - 📚 Major: Hydrology and Water Resources
-- 🔬 Research interests: Soil water and groundwater
+- 🔬 Research interests: Heat and salt transport simulation in cold-region groundwater · Hydrogeological parameter estimation
 
 ## 🛠️ Tech Stack
 
