@@ -2,7 +2,7 @@
   <img src="assets/banner.svg" alt="Hello, I'm Zikai Ping — Hydrology and Water Resources, Jilin University" width="100%">
 </p>
 
-<p align="center"><em>Welcome to my GitHub profile! 🌊</em></p>
+
 
 ---
 
