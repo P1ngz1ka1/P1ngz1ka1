@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Hello, I'm Zikai Ping — Hydrology and Water Resources, Jilin University" width="100%">
+  <img src="assets/banner.svg" alt="Hello, I'm Zikai Ping" width="100%">
 </p>
 
 
